@@ -1,6 +1,17 @@
 {
   "version": 1,
-  "photos": [],
+  "photos": [
+    "images/photo-01.png",
+    "images/photo-02.png",
+    "images/photo-03.png",
+    "images/photo-04.png",
+    "images/photo-05.png",
+    "images/photo-06.png",
+    "images/photo-07.png",
+    "images/photo-08.png",
+    "images/photo-09.png",
+    "images/photo-10.png"
+  ],
   "questions": [
     "この学校、校長先生が絶対に忍者だ。なぜそう思った？",
     "寝坊の言い訳としては正直すぎる一言とは？",
